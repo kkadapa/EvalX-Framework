@@ -1,0 +1,39 @@
+{
+  "gpt-3.5-turbo_trivia": {
+    "metrics": {
+      "accuracy": {
+        "accuracy": 0.3333333333333333,
+        "matches": 1,
+        "total": 3,
+        "mode": "exact"
+      },
+      "latency": {
+        "mean_latency_ms": 104.61219151814778,
+        "p95_latency_ms": 105.02886772155762,
+        "min_latency_ms": 104.37703132629395,
+        "max_latency_ms": 105.02886772155762
+      },
+      "robustness": {
+        "robustness_score": "Not implemented in MVP runner",
+        "note": "Requires PerturbationRunner to inject noise."
+      }
+    },
+    "details": [
+      {
+        "input": "What is the capital of France?",
+        "prediction": "Paris",
+        "reference": "Paris"
+      },
+      {
+        "input": "What is 2 + 2?",
+        "prediction": "Paris",
+        "reference": "4"
+      },
+      {
+        "input": "Who wrote Hamlet?",
+        "prediction": "Paris",
+        "reference": "Shakespeare"
+      }
+    ]
+  }
+}

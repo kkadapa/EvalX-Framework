@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "evalx"
+version = "0.1.0"
+description = "A production-grade, open-source AI evaluation framework."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+    { name = "EvalX Team", email = "research@evalx.ai" },
+]
+keywords = ["ai", "llm", "evaluation", "benchmark", "research"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    "pydantic>=2.0.0",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "fastapi>=0.100.0",
+    "jinja2>=3.1.0",
+    "tqdm>=4.65.0",
+    "uvicorn>=0.22.0",  # For API mode
+    "httpx>=0.24.0",    # For async HTTP requests
+    "rich>=13.0.0",     # For pretty terminal output
+    "openai>=1.0.0",    # For OpenAI models
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+    "isort",
+    "mypy",
+    "ruff"
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["evalx"]

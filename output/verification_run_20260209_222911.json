@@ -1,0 +1,29 @@
+{
+  "mock-model_mock-task": {
+    "metrics": {
+      "accuracy": {
+        "accuracy": 0.6666666666666666,
+        "matches": 2,
+        "total": 3,
+        "mode": "exact"
+      }
+    },
+    "details": [
+      {
+        "input": "What is the capital of France?",
+        "prediction": "Paris",
+        "reference": "Paris"
+      },
+      {
+        "input": "What is 2+2?",
+        "prediction": "4",
+        "reference": "4"
+      },
+      {
+        "input": "What is the capital of Germany?",
+        "prediction": "Unknown",
+        "reference": "Berlin"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "EvalX Team"
+  given-names: "Research"
+title: "EvalX: A Standardized Framework for LLM Evaluation"
+version: 0.1.0
+date-released: 2023-10-27
+url: "https://github.com/yourusername/evalx"
+preferred-citation:
+  type: software
+  authors:
+  - family-names: "EvalX Team"
+    given-names: "Research"
+  title: "EvalX: A Standardized Framework for LLM Evaluation"
+  year: 2023
