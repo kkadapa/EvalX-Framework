@@ -1,6 +1,10 @@
 import asyncio
 import os
 import json
+from dotenv import load_dotenv
+
+load_dotenv()
+
 from typing import List, Dict, Any
 from fastapi import FastAPI, WebSocket, BackgroundTasks
 from fastapi.middleware.cors import CORSMiddleware
@@ -9,6 +13,7 @@ from pydantic import BaseModel as IOBaseModel
 from .core.config import EvalConfig, ModelConfig, TaskConfig, EvaluatorConfig
 from .core.pipeline import Pipeline
 from .models.openai import OpenAIModel
+from .models.groq import GroqModel
 from .models.base import BaseModel
 from .datasets.json_dataset import JSONDataset
 from .evaluators.accuracy import AccuracyEvaluator
@@ -61,7 +66,7 @@ def get_config_options():
     """Return available models, tasks, and evaluators."""
     # In a real app, these would scan registries or directories
     return {
-        "models": ["gpt-3.5-turbo", "gpt-4", "mock-model"],
+        "models": ["gpt-3.5-turbo", "gpt-4", "llama3-8b-8192", "llama3-70b-8192", "mixtral-8x7b-32768", "mock-model"],
         "tasks": ["trivia", "math", "logic"],
         "evaluators": ["accuracy", "latency", "robustness"]
     }
